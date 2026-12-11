@@ -111,7 +111,14 @@ Line-Follower-and-Obstacle-Avoidance-Robot/
 
 ## Project Gallery
 
-Project photographs and circuit diagrams will be added here.
+### Complete Robot
+![Top View 1](images/top1.jpeg)
+
+### Front View
+![Front View](images/front.jpeg)
+
+### Top View
+![Top View 2](images/top2.jpeg)
 
 ---
 
