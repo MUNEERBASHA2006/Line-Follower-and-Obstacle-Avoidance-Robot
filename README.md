@@ -86,6 +86,16 @@ Line-Follower-and-Obstacle-Avoidance-Robot/
 │
 ├── line_follow.ino
 ├── README.md
+├── circuit
+      ├── Line_Follower_Robot.kicad_sch
+      ├── Line_Follower_Robot.pdf
+      ├── Line_Follower_Robot.svg
+      ├── README.md
+├── images
+      ├── .gitkeep
+      ├── front.jpeg
+      ├── top1.jpeg
+      ├── top2.jpeg
 ```
 
 ## Future Improvements
@@ -108,6 +118,23 @@ Line-Follower-and-Obstacle-Avoidance-Robot/
 - Interfaced IR sensors, ultrasonic sensor, servo motor and HW-095 motor driver.
 - Worked on motor connections and hardware setup.
 - Supported system integration and testing.
+
+## Circuit Diagram
+
+The following schematic documents the electrical connections between the Arduino UNO, motor driver, IR sensors, ultrasonic sensor, servo motor, and power supply.
+
+### Hardware Wiring Schematic
+
+![Circuit Schematic](circuit/Line_Follower_Robot_Schematic.png)
+
+### Download and Source Files
+
+- [View / Download Circuit Diagram (PDF)](circuit/Line_Follower_Robot.pdf)
+- [View Scalable Schematic (SVG)](circuit/Line_Follower_Robot.svg)
+- [View Editable KiCad Schematic](circuit/Line_Follower_Robot.kicad_sch)
+- [Circuit Documentation](circuit/README.md)
+
+**Note:** The schematic uses generic connectors to represent the HW-095 motor driver and other modules. Connector pin numbering is a documentation convention and may not represent the physical header order. The prototype's battery protection and motor-driver regulator configuration were not verified.
 
 ## Project Gallery
 
