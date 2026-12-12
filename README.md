@@ -112,13 +112,13 @@ Line-Follower-and-Obstacle-Avoidance-Robot/
 ## Project Gallery
 
 ### Complete Robot
-![Top View 1](images/top1.jpeg)
+<img src="images/top1.jpeg" alt="top view" width="300" />
 
 ### Front View
-![Front View](images/front.jpeg)
+<img src="images/front.jpeg" alt="front view" width="300" />
 
 ### Top View
-![Top View 2](images/top2.jpeg)
+<img src="images/top2.jpeg" alt="top view" width="300" />
 
 ---
 
