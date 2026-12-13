@@ -139,13 +139,13 @@ The following schematic documents the electrical connections between the Arduino
 ## Project Gallery
 
 ### Complete Robot
-<img src="images/top1.jpeg" alt="top view" width="300" />
+<img src="images/top1.jpeg" alt="top view" width="400" />
 
 ### Front View
-<img src="images/front.jpeg" alt="front view" width="300" />
+<img src="images/front.jpeg" alt="front view" width="400" />
 
 ### Top View
-<img src="images/top2.jpeg" alt="top view" width="300" />
+<img src="images/top2.jpeg" alt="top view" width="400" />
 
 ---
 
